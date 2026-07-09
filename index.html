@@ -3,7 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Inkwell — Text to Handwriting</title>
+<title>Inkwell — Free Text to Handwriting Converter | PDF to Handwritten Notes</title>
+<meta name="description" content="Convert text, PDF or Word documents into realistic handwritten notes — 100% free, no sign-up, no watermark. Real paper, custom fonts, handwritten math and tables. Runs entirely in your browser.">
+<meta name="keywords" content="text to handwriting, text to handwriting converter, pdf to handwriting, assignment to handwriting, handwriting generator, convert text to handwritten notes">
+<link rel="canonical" href="https://handwiting-2-0.vercel.app/">
+<meta name="theme-color" content="#0f1117">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Inkwell — Free Text to Handwriting Converter">
+<meta property="og:description" content="Turn any text, PDF or DOCX into realistic handwritten pages. Real paper photos, 10+ pens, math, tables, drawing — 100% free, in your browser.">
+<meta property="og:url" content="https://handwiting-2-0.vercel.app/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Inkwell",
+"url":"https://handwiting-2-0.vercel.app/","applicationCategory":"UtilitiesApplication",
+"operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
+"description":"Free text to handwriting converter. Turns text, PDF and DOCX into realistic handwritten notes in the browser."}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Caveat&family=Homemade+Apple&family=Kalam&family=Patrick+Hand&family=Shadows+Into+Light&family=Bad+Script&family=Galada&family=Aref+Ruqaa&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
@@ -184,6 +199,22 @@ border-radius:50%;animation:spin .8s linear infinite}
 background:#1c2030f5;border:1px solid var(--border);color:var(--text);border-radius:10px;
 padding:10px 18px;font-size:13px;box-shadow:0 14px 36px #000b;animation:toastIn .25s ease}
 @keyframes toastIn{from{opacity:0;transform:translate(-50%,10px)}to{opacity:1;transform:translate(-50%,0)}}
+#uploadScreen{flex-direction:column;padding:56px 18px;gap:26px}
+.landing{position:relative;z-index:1;width:min(760px,94vw);color:var(--muted)}
+.landing h2{color:var(--text);font-size:20px;letter-spacing:-.01em;margin:34px 0 14px;text-align:center}
+.feat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.feat{background:#ffffff06;border:1px solid var(--border);border-radius:12px;padding:14px;font-size:13px;line-height:1.55}
+.feat b{display:block;color:var(--text);margin-bottom:5px}
+.how{list-style:none;display:flex;flex-direction:column;gap:9px;font-size:13.5px;line-height:1.55}
+.how b{color:var(--text)}
+.faq details{background:#ffffff06;border:1px solid var(--border);border-radius:10px;padding:11px 14px;margin-bottom:8px;font-size:13.5px}
+.faq summary{cursor:pointer;color:var(--text);font-weight:500}
+.faq p{margin-top:8px;line-height:1.6}
+.site-footer{text-align:center;font-size:12.5px;margin:36px 0 8px}
+.site-footer a{color:var(--muted)}
+.site-footer a:hover{color:var(--text)}
+.ad-slot{position:relative;z-index:1;width:min(760px,94vw);min-height:90px;border:1px dashed var(--border);border-radius:10px;align-items:center;justify-content:center;color:#4a4f6e;font-size:11px}
+.pro-list{margin:12px 0 16px 18px;font-size:13.5px;line-height:1.9;color:var(--muted)}
 </style>
 </head>
 <body class="pen-caveat ink-blue">
@@ -202,6 +233,52 @@ padding:10px 18px;font-size:13px;box-shadow:0 14px 36px #000b;animation:toastIn 
     <div class="or-divider"><span>or paste text</span></div>
     <textarea id="pasteBox" placeholder="Paste or type your text here..."></textarea>
     <button id="pasteBtn" class="btn-secondary" style="width:100%">Use this text &rarr;</button>
+  </div>
+
+  <!-- ADSENSE SLOT 1: paste your ad unit inside this div, then remove style="display:none" -->
+  <div class="ad-slot" style="display:none"></div>
+
+  <div class="landing">
+    <h2>Turn any text into realistic handwriting — free</h2>
+    <div class="feat-grid">
+      <div class="feat"><b>Looks genuinely written</b>Pen-pressure ink shading, baseline drift, slant wobble — no two letters are ever identical.</div>
+      <div class="feat"><b>Real paper</b>Photographed paper backgrounds, or upload your own — the ruling is detected automatically and your writing sits on the lines.</div>
+      <div class="feat"><b>More than text</b>Handwritten math (fractions, roots, powers), hand-drawn tables, freehand drawing, underlines, four ink colours.</div>
+      <div class="feat"><b>Import anything</b>PDF, DOCX or plain text. Pages are created automatically as your text flows.</div>
+      <div class="feat"><b>Your handwriting</b>Upload a font made from your own handwriting and every realism effect still applies.</div>
+      <div class="feat"><b>Private by design</b>Everything runs in your browser. Your documents are never uploaded to any server.</div>
+    </div>
+    <h2>How it works</h2>
+    <ol class="how">
+      <li><b>1. Add your text</b> — drop a PDF or DOCX, or just paste text.</li>
+      <li><b>2. Make it yours</b> — pick paper, pen, ink and messiness; drag blocks anywhere; style individual words.</li>
+      <li><b>3. Preview &amp; download</b> — see the exact final pages, then export as PDF or PNG.</li>
+    </ol>
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+      <details><summary>Is Inkwell free?</summary><p>Yes — completely free. Every feature is included: all papers and pens, custom font and paper uploads, math, tables, drawing, high-resolution export, and PDF/PNG downloads. No sign-up, no watermarks.</p></details>
+      <details><summary>Are my files uploaded anywhere?</summary><p>No. Inkwell is a fully client-side app — your PDFs, documents and text are processed inside your browser and never leave your device.</p></details>
+      <details><summary>Can it use my own handwriting?</summary><p>Yes. Create a font from your handwriting with a free service like Calligraphr, then upload the .ttf in the Pen panel. Inkwell applies its realism engine on top so it doesn't look like a font.</p></details>
+      <details><summary>Does it work on phones?</summary><p>Yes — dragging, editing and drawing all support touch and stylus input.</p></details>
+      <details><summary>What paper sizes are supported?</summary><p>A4, A5, US Letter and US Legal, with lined, notebook, graph, plain and real photographed paper styles.</p></details>
+    </div>
+    <footer class="site-footer">
+      &copy; Inkwell &middot; <a href="#" id="privacyLink">Privacy Policy</a>
+    </footer>
+  </div>
+</div>
+
+<!-- ── Privacy modal ── -->
+<div id="privacyModal" class="overlay-mask hidden">
+  <div class="overlay-card" style="max-width:560px;text-align:left;max-height:80vh;overflow-y:auto">
+    <h3 style="margin-top:0">Privacy Policy</h3>
+    <div class="small" style="color:var(--muted);line-height:1.7">
+      <p><b style="color:var(--text)">Your documents stay on your device.</b> Inkwell runs entirely in your browser. Files you open (PDF, DOCX, TXT, images, fonts) are processed locally and are never uploaded to our servers — we don't have servers that receive them.</p>
+      <p><b style="color:var(--text)">Third-party resources.</b> The app loads fonts from Google Fonts and libraries from cdnjs.cloudflare.com; those providers may log standard request data such as your IP address.</p>
+      <p><b style="color:var(--text)">Advertising &amp; analytics.</b> If ads are shown on this site, the ad provider (e.g. Google AdSense) may use cookies to personalise ads; you can opt out at adssettings.google.com. We do not otherwise track you.</p>
+            
+    </div>
+    <button id="closePrivacy" class="btn-ghost" style="width:100%;margin-top:12px">Close</button>
   </div>
 </div>
 
@@ -2037,6 +2114,12 @@ function toast(html){
   const t=document.createElement('div');t.className='toast';t.innerHTML=html;
   document.body.appendChild(t);setTimeout(()=>t.remove(),3200);
 }
+
+// ─── Privacy modal ─────────────────────────────────────
+const privacyModal=document.getElementById('privacyModal');
+document.getElementById('privacyLink').addEventListener('click',e=>{e.preventDefault();privacyModal.classList.remove('hidden');});
+document.getElementById('closePrivacy').addEventListener('click',()=>privacyModal.classList.add('hidden'));
+privacyModal.addEventListener('mousedown',e=>{if(e.target===privacyModal)privacyModal.classList.add('hidden');});
 
 render();renderSample();
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(renderSample);
